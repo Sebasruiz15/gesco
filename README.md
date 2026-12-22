@@ -3,7 +3,7 @@
 Sitio web oficial de GESCO Consultorías, firma de asesoría a Proveedores de Servicios de
 Telecomunicaciones (ISPs) en Colombia, con formulario de contacto funcional.
 
-🔗 En producción: https://gesco-sigma.vercel.app
+🔗 En producción: https://gescocol.com
 
 ## Stack
 
@@ -58,5 +58,4 @@ Nunca subas el archivo `.env` a git — ya está excluido en `.gitignore`.
 ## Próximas mejoras
 
 - Agregar tests al middleware `validarContacto` con Vitest o Jest.
-- Desplegar el frontend en Vercel/Netlify y el backend en Render/Railway.
 - Agregar rate limiting al endpoint `/api/contacto` para evitar spam.
