@@ -1,7 +1,9 @@
 # GESCO Consultorías — Sitio web
 
-Proyecto de aprendizaje full-stack: landing page para GESCO Consultorías
-(firma de consultoría para ISP's) con formulario de contacto funcional.
+Sitio web oficial de GESCO Consultorías, firma de asesoría a Proveedores de Servicios de
+Telecomunicaciones (ISPs) en Colombia, con formulario de contacto funcional.
+
+🔗 En producción: https://gesco-sigma.vercel.app
 
 ## Stack
 
@@ -53,7 +55,7 @@ El sitio queda en `http://localhost:5173`.
 
 Nunca subas el archivo `.env` a git — ya está excluido en `.gitignore`.
 
-## Próximos pasos sugeridos (para seguir aprendiendo)
+## Próximas mejoras
 
 - Agregar tests al middleware `validarContacto` con Vitest o Jest.
 - Desplegar el frontend en Vercel/Netlify y el backend en Render/Railway.
